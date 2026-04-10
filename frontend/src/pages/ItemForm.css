@@ -1,0 +1,72 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    min-height: calc(100vh - 60px);
+}
+
+.form-card {
+    background: #16213e;
+    border-radius: 12px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    height: fit-content;
+    margin-top: 2rem;
+}
+
+.form-card h2 {
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    background: #0f3460;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    color: #fff;
+    font-size: 0.9rem;
+    outline: none;
+    resize: vertical;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.form-group textarea:focus {
+    border-color: #e94560;
+}
+
+.form-group textarea::placeholder {
+    color: #666;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.form-buttons .btn-primary {
+    flex: 1;
+}
+
+.btn-cancel {
+    flex: 1;
+    padding: 0.75rem;
+    background: transparent;
+    border: 1px solid #555;
+    color: #a8a8b3;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+    border-color: #888;
+    color: #fff;
+}

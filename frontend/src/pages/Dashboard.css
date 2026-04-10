@@ -1,0 +1,132 @@
+.dashboard {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+    color: #fff;
+    margin-bottom: 0.2rem;
+}
+
+.welcome-text {
+    color: #a8a8b3;
+    font-size: 0.9rem;
+}
+
+.btn-add {
+    background: #e94560;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-add:hover {
+    background: #d63851;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #a8a8b3;
+}
+
+.empty-state p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.2rem;
+}
+
+.item-card {
+    background: #16213e;
+    border-radius: 10px;
+    padding: 1.4rem;
+    position: relative;
+    transition: transform 0.15s, box-shadow 0.15s;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.item-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.item-card h3 {
+    color: #fff;
+    margin-bottom: 0.5rem;
+    font-size: 1.05rem;
+}
+
+.item-card p {
+    color: #a8a8b3;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.item-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.btn-edit {
+    background: transparent;
+    border: 1px solid #533483;
+    color: #8e6eb5;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-edit:hover {
+    background: #533483;
+    color: #fff;
+}
+
+.btn-delete {
+    background: transparent;
+    border: 1px solid #e94560;
+    color: #e94560;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-delete:hover {
+    background: #e94560;
+    color: #fff;
+}
+
+.item-date {
+    display: block;
+    margin-top: 0.8rem;
+    color: #666;
+    font-size: 0.75rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: #a8a8b3;
+    font-size: 1rem;
+}
